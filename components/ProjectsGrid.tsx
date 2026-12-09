@@ -4,14 +4,49 @@ import { motion } from "framer-motion";
 
 interface Project {
   title: string;
+  role?: string;
   description: string;
-  image: string;
+  image?: string;
   tags: string[];
-  link: string;
-  repo: string;
+  link?: string;
+  repo?: string;
 }
 
 const projects: Project[] = [
+  {
+    title: "Shams Aljazirah",
+    role: "Sole Full-Stack Developer",
+    description:
+      "Independently developed a production 8-page multilingual service platform (Arabic, English, Russian, Hindi) with RTL/LTR support, a MongoDB-backed CRUD admin dashboard for services and articles, Resend inquiry forms, WhatsApp integration, and Docker deployment via Dokploy.",
+    tags: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Resend",
+      "Docker",
+      "Dokploy",
+    ],
+    link: "https://shamseljazirih.cloud",
+  },
+  {
+    title: "ShazmLC",
+    role: "Full-Stack Developer Contributor",
+    description:
+      "Contributed to existing client-facing websites and an internal ERP system—implementing new front-end and back-end features, migrating a client site from WordPress to Next.js and TypeScript, building AI chatbots and n8n workflows, and integrating REST APIs and Stripe.",
+    image: "/assets/Cover.png",
+    tags: [
+      "Next.js",
+      "TypeScript",
+      "REST APIs",
+      "AI Chatbots",
+      "n8n",
+      "Stripe",
+      "Dokploy",
+    ],
+  },
   {
     title: "React Academy",
     description:
@@ -84,11 +119,29 @@ export default function ProjectsGrid() {
           >
             {/* Project Image Container */}
             <div className="relative h-64 overflow-hidden">
-              <img
-                src={project.image}
-                alt={project.title}
-                className="w-auto h-auto object-cover p-4 transition-transform duration-700 group-hover:scale-101"
-              />
+              {project.image ? (
+                <img
+                  src={project.image}
+                  alt={project.title}
+                  className="w-auto h-auto object-cover p-4 transition-transform duration-700 group-hover:scale-101"
+                />
+              ) : (
+                <div className="w-full h-full flex flex-col justify-between p-6 bg-gradient-to-br from-white/[0.04] to-green-500/[0.06] border-b border-white/10">
+                  <span className="font-mono text-[11px] uppercase tracking-widest text-green-300/80">
+                    {project.role || "Production Project"}
+                  </span>
+                  <div>
+                    <p className="font-heading text-3xl font-bold text-white/90 tracking-tight">
+                      {project.title}
+                    </p>
+                    {project.link && (
+                      <p className="font-mono text-xs text-white/40 mt-1">
+                        {project.link.replace(/^https?:\/\//, "")}
+                      </p>
+                    )}
+                  </div>
+                </div>
+              )}
               <div className="absolute inset-0 bg-gradient-to-t from-[#0b1f17] via-transparent to-transparent opacity-80" />
 
               {/* Floating Link Icon */}
@@ -134,24 +187,30 @@ export default function ProjectsGrid() {
                 {project.description}
               </p>
 
-              <motion.a
-                href={project.link}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 text-sm font-bold text-white group/btn relative"
-              >
-                <span className="relative z-10">EXPLORE PROJECT</span>
-                <span className="w-0 h-[2px] bg-green-400 absolute bottom-[-4px] left-0 group-hover/btn:w-full transition-all duration-300" />
-                <svg
-                  viewBox="0 0 24 24"
-                  className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2.5"
+              {project.link ? (
+                <motion.a
+                  href={project.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 font-sans text-sm font-medium text-white group/btn relative"
                 >
-                  <path d="M5 12h14M12 5l7 7-7 7" />
-                </svg>
-              </motion.a>
+                  <span className="relative z-10">Explore Project</span>
+                  <span className="w-0 h-[2px] bg-green-400 absolute bottom-[-4px] left-0 group-hover/btn:w-full transition-all duration-300" />
+                  <svg
+                    viewBox="0 0 24 24"
+                    className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2.5"
+                  >
+                    <path d="M5 12h14M12 5l7 7-7 7" />
+                  </svg>
+                </motion.a>
+              ) : (
+                <span className="inline-flex items-center font-mono text-xs uppercase tracking-wider text-white/40">
+                  {project.role || "Client Contribution"}
+                </span>
+              )}
             </div>
           </motion.div>
         ))}

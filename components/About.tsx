@@ -41,20 +41,32 @@ export default function About() {
           <div className="absolute top-0 left-0 w-8 h-8 border-t-2 border-l-2 border-green-400/30 rounded-tl-2xl" />
           <div className="absolute bottom-0 right-0 w-8 h-8 border-b-2 border-r-2 border-green-400/30 rounded-br-2xl" />
 
-          <div className="space-y-6 text-lg md:text-xl text-gray-300 leading-relaxed max-w-4xl mx-auto relative z-10">
+          <div className="space-y-6 font-sans font-normal text-base md:text-lg text-gray-300 leading-relaxed max-w-4xl mx-auto relative z-10">
             <p>
-              I'm{" "}
+              I&apos;m{" "}
               <span className="text-green-300 font-semibold">Omar Nasser</span>,
-              a Web Developer with{" "}
-              <span className="text-green-300 font-semibold">+2 years</span> of
-              experience developing responsive and user-friendly web
-              applications.
+              a Full-Stack JavaScript Developer based in Ajman, UAE, working
+              with{" "}
+              <span className="text-green-300 font-semibold">
+                Next.js, React.js, TypeScript, Node.js
+              </span>
+              , and the MERN stack. I&apos;ve independently built and
+              maintained a multilingual company platform and admin system at{" "}
+              <span className="text-green-300 font-semibold">
+                Shams Aljazirah
+              </span>
+              , and worked at{" "}
+              <span className="text-green-300 font-semibold">ShazmLC</span>{" "}
+              developing and maintaining 7 client-facing websites alongside an
+              internal ERP system.
             </p>
             <p>
-              Proficient in front-end technologies and junior in back-end
-              development using Node.js, Express.js, and MongoDB. I focus on
-              designing and implementing scalable APIs, with a strong commitment
-              to clean code, high performance, and exceptional user experience.
+              My day-to-day work covers REST API development, database
+              management with MongoDB, Mongoose, MySQL, PostgreSQL, and Prisma,
+              and building CRUD admin dashboards. I also handle third-party
+              integrations like Resend and Stripe, build AI chatbots and n8n
+              workflow automations, and deploy applications using Docker and
+              Dokploy.
             </p>
 
             {/* Stats Grid */}
@@ -66,9 +78,11 @@ export default function About() {
                   backgroundColor: "rgba(255,255,255,0.08)",
                 }}
               >
-                <h4 className="text-green-400 font-bold text-4xl mb-3 mt-4">2+</h4>
-                <p className="text-white/60 text-[10px] uppercase tracking-widest font-bold">
-                  Years Experience
+                <h4 className="font-heading text-green-400 font-bold text-4xl mb-3 mt-4">
+                  7+
+                </h4>
+                <p className="font-mono text-white/60 text-[10px] uppercase tracking-widest font-bold">
+                  Client Websites
                 </p>
               </motion.div>
 
@@ -79,9 +93,11 @@ export default function About() {
                   backgroundColor: "rgba(255,255,255,0.08)",
                 }}
               >
-                <h4 className="text-green-400 font-bold text-4xl mb-3 mt-5">10+</h4>
-                <p className="text-white/60 text-[10px] uppercase tracking-widest font-bold">
-                  Projects Done
+                <h4 className="font-heading text-green-400 font-bold text-4xl mb-3 mt-5">
+                  100+
+                </h4>
+                <p className="font-mono text-white/60 text-[10px] uppercase tracking-widest font-bold">
+                  Services Cataloged
                 </p>
               </motion.div>
             </div>

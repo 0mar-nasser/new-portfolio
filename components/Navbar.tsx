@@ -28,7 +28,7 @@ export default function Navbar() {
           <motion.a
             key={link}
             href={link === "Contact" ? "#contact" : `#${link.toLowerCase()}`}
-            className="text-gray-300 relative cursor-pointer"
+            className="text-gray-300 relative cursor-pointer-[18px] text-lg"
             whileHover={{ scale: 1.05 , color: "#00ff88ff" }}
           >
             {link}

@@ -4,40 +4,51 @@ import { motion } from "framer-motion";
 
 const skillCategories = [
   {
-    title: "Frontend",
+    title: "Frontend Development",
+    file: "frontend.json",
     skills: [
-      "HTML",
-      "CSS",
-      "JavaScript",
-      "React",
-      "Next.js",
+      "JavaScript (ES6+)",
       "TypeScript",
+      "React.js",
+      "Next.js",
+      "HTML5 / CSS3",
       "Tailwind CSS",
+      "Sass",
       "Bootstrap",
+      "Responsive Design",
+      "i18next",
     ],
   },
   {
-    title: "Backend",
+    title: "Backend Development",
+    file: "backend.json",
     skills: [
       "Node.js",
       "Express.js",
-      "PHP",
-      "Laravel",
+      "REST APIs",
       "MongoDB",
-      "SQL",
-      "RESTful API",
+      "Mongoose",
+      "MySQL",
+      "PostgreSQL",
+      "Prisma",
+      "PHP (Basic)",
+      "Laravel (Basic)",
     ],
   },
   {
-    title: "Tools & Design",
+    title: "Tools & Technologies",
+    file: "tools.json",
     skills: [
       "Git & GitHub",
-      "Figma",
-      "Adobe Photoshop",
-      "Adobe Premiere Pro",
-      "GSAP",
-      "Framer Motion",
-      "UI & Animation libraries",
+      "Postman",
+      "Docker",
+      "Dokploy",
+      "n8n",
+      "Resend",
+      "AI API Integration",
+      "AI Chatbots",
+      "WordPress",
+      "Wix Studio",
     ],
   },
 ];
@@ -81,7 +92,7 @@ export default function Skills() {
                   <div className="w-2.5 h-2.5 rounded-full bg-green-500/40" />
                 </div>
                 <div className="text-[10px] text-white/30 font-mono tracking-widest uppercase">
-                  {category.title.toLowerCase().replace(/\s/g, "")}.json
+                  {category.file}
                 </div>
               </div>
 
@@ -89,15 +100,18 @@ export default function Skills() {
               <div className="p-6 font-mono text-sm leading-relaxed">
                 <div className="flex gap-3 mb-2">
                   <span className="text-white/20">01</span>
-                  <p className="text-blue-400">"{category.title}": [</p>
+                  <p className="text-blue-400">
+                    &quot;{category.title}&quot;: [
+                  </p>
                 </div>
                 {category.skills.map((skill, idx) => (
                   <div key={idx} className="flex gap-3">
                     <span className="text-white/20">
                       {String(idx + 2).padStart(2, "0")}
                     </span>
-                    <p className="pl-6 text-green-300">
-                      "{skill}"{idx < category.skills.length - 1 ? "," : ""}
+                    <p className="pl-6 font-sans font-medium text-green-300">
+                      &quot;{skill}&quot;
+                      {idx < category.skills.length - 1 ? "," : ""}
                     </p>
                   </div>
                 ))}
