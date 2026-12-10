@@ -34,12 +34,6 @@ html.lenis body {
   pointer-events: none;
 }
 
-body {
-  background-attachment: fixed;
-  color: white;
-  overflow-x: hidden;
-}
-
 /* Glass */
 .glass-card {
   background: rgba(255, 255, 255, 0.05);
@@ -130,42 +124,13 @@ body {
   --sidebar-ring: oklch(0.7 0.2 160);
 }
 
-.dark {
-  --background: oklch(0.12 0.02 160);
-  --foreground: oklch(0.98 0.01 160);
-  --card: oklch(0.14 0.03 160);
-  --card-foreground: oklch(0.98 0.01 160);
-  --popover: oklch(0.14 0.03 160);
-  --popover-foreground: oklch(0.98 0.01 160);
-  --primary: oklch(0.7 0.2 160);
-  --primary-foreground: oklch(0.12 0.02 160);
-  --secondary: oklch(0.2 0.05 160);
-  --secondary-foreground: oklch(0.98 0.01 160);
-  --muted: oklch(0.2 0.05 160);
-  --muted-foreground: oklch(0.7 0.05 160);
-  --accent: oklch(0.2 0.05 160);
-  --accent-foreground: oklch(0.98 0.01 160);
-  --destructive: oklch(0.5 0.2 25);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.7 0.2 160);
-  --sidebar: oklch(0.14 0.03 160);
-  --sidebar-foreground: oklch(0.98 0.01 160);
-  --sidebar-primary: oklch(0.7 0.2 160);
-  --sidebar-primary-foreground: oklch(0.12 0.02 160);
-  --sidebar-accent: oklch(0.2 0.05 160);
-  --sidebar-accent-foreground: oklch(0.98 0.01 160);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.7 0.2 160);
-}
-
 @layer base {
   * {
     @apply border-border outline-ring/50;
   }
 
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground overflow-x-hidden;
   }
 
   html {
@@ -186,6 +151,7 @@ body {
   from {
     transform: translateX(0);
   }
+
   to {
     transform: translateX(-100%);
   }
