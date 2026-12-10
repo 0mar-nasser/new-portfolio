@@ -12,7 +12,7 @@ const socialLinks = [
   },
   {
     name: "LinkedIn",
-    href: "https://www.linkedin.com/in/omar-naser-3607a725b/",
+    href: "https://www.linkedin.com/in/omar-nasser-dev/",
     icon: FaLinkedin,
   },
   {
@@ -25,7 +25,7 @@ const socialLinks = [
 export default function Hero() {
   return (
     <section id="home" className="w-full pt-12 md:pt-20">
-      <div className="max-w-[1200px] mx-auto px-6 pb-16 md:pb-24 grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
+      <div className="max-w-[1200px] mx-auto px-6 md:pb-8 grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
         {/* Left Column: Name, Title, Specialization, Intro, CTAs & Socials */}
         <div className="md:col-span-7">
           <div className="mb-6">
@@ -56,17 +56,6 @@ export default function Hero() {
               Next.js | React.js | TypeScript | Node.js
             </motion.p>
           </div>
-
-          <motion.p
-            className="font-sans font-normal text-base md:text-lg text-gray-300 leading-relaxed max-w-xl mb-8"
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.4, duration: 0.6, ease: "easeOut" }}
-          >
-            Building production web applications, multilingual service
-            platforms, REST APIs, and database-backed admin dashboards with a
-            focus on clean code and reliable performance.
-          </motion.p>
 
           {/* CTA Buttons */}
           <div className="flex flex-wrap items-center gap-4 pt-2">
@@ -185,9 +174,9 @@ export default function Hero() {
                     social.name === "Email" ? undefined : "noopener noreferrer"
                   }
                   aria-label={social.name}
-                  className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-gray-300 hover:text-green-400 hover:border-green-400/40 transition-colors duration-200"
+                  className="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-gray-300 hover:text-green-400 hover:border-green-400/40 transition-colors duration-200"
                 >
-                  <Icon className="w-4 h-4" />
+                  <Icon className="w-5 h-5" />
                 </a>
               );
             })}
@@ -201,7 +190,7 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.2, ease: "easeOut" }}
         >
-          <div className="w-72 sm:w-80 md:w-full max-w-[360px] glass-card p-3 border-white/15 shadow-[0_0_50px_rgba(74,222,128,0.08)]">
+          <div className="w-84 glass-card p-3 border-white/15 shadow-[0_0_50px_rgba(74,222,128,0.08)]">
             <div className="relative aspect-[4/5] w-full rounded-2xl overflow-hidden border border-white/10 bg-[#0b1f17]">
               <img
                 src="/assets/Me.jpeg"

@@ -15,9 +15,9 @@ interface Project {
 const projects: Project[] = [
   {
     title: "Shams Aljazirah",
-    role: "Sole Full-Stack Developer",
     description:
       "Independently developed a production 8-page multilingual service platform (Arabic, English, Russian, Hindi) with RTL/LTR support, a MongoDB-backed CRUD admin dashboard for services and articles, Resend inquiry forms, WhatsApp integration, and Docker deployment via Dokploy.",
+    image: "/assets/shams-aljazirah.png",
     tags: [
       "Next.js",
       "TypeScript",
@@ -32,11 +32,10 @@ const projects: Project[] = [
     link: "https://shamseljazirih.cloud",
   },
   {
-    title: "ShazmLC",
-    role: "Full-Stack Developer Contributor",
+    title: "Shazm LC",
     description:
       "Contributed to existing client-facing websites and an internal ERP system—implementing new front-end and back-end features, migrating a client site from WordPress to Next.js and TypeScript, building AI chatbots and n8n workflows, and integrating REST APIs and Stripe.",
-    image: "/assets/Cover.png",
+    image: "/assets/shazmlc.png",
     tags: [
       "Next.js",
       "TypeScript",
@@ -46,6 +45,7 @@ const projects: Project[] = [
       "Stripe",
       "Dokploy",
     ],
+    link: "https://shazmlc.com/ar",
   },
   {
     title: "React Academy",
